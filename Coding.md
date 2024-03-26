@@ -1,5 +1,10 @@
 ## Mechanics ##
-Blah Blah Blah
+### Character Mechanics ###
+blah blah blah
+### Environment Mechanics ###
+blah blah blah
+### Enemy Mechanics ###
+blah blah blah
 
 
 ## Unity Checklist ##
