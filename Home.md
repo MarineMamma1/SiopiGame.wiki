@@ -1,6 +1,6 @@
 ## Game Description ##
 
-> Description blah blah blah
+Description of game will go here
 
 ## Page Links ##
 - [[Design]]
