@@ -1,6 +1,6 @@
 ## Subcategories ##
-- Concept Art
-- 2D Art
-- 3D Art
-- Level Design
-- 
+- [[Style Guide]]
+- [[Concept Art]]
+- [[Level Design]]
+- [[Character Design]]
+- [[UI Design]]
