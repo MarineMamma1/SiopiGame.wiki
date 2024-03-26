@@ -4,6 +4,6 @@
 
 ## Page Links ##
 - [[Design]]
-- [[Audio/Music]]
+- [[Audio]]
 - [[Coding]]
 
