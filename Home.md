@@ -3,8 +3,7 @@
 > Description blah blah blah
 
 ## Page Links ##
-- [[Game Design]]
+- [[Design]]
 - [[Audio/Music]]
 - [[Coding]]
-- [[Mechanics]
 
