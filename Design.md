@@ -1,6 +1,17 @@
-## Subcategories ##
-- [[Style Guide]]
-- [[Concept Art]]
-- [[Level Design]]
-- [[Character Design]]
-- [[UI Design]]
+## Style Guide ##
+> Blah Blah Blah
+
+## Concept Art ##
+> Blah Blah Blah
+
+
+## Level Design ##
+> Blah Blah Blah
+
+
+## Character Design ##
+> Blah Blah Blah
+
+
+## UI Design ##
+> Blah Blah Blah
