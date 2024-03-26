@@ -1,6 +1,7 @@
 ## Music ##
 ### Inspirations ###
 Blah Blah Blah
+### Theme ###
 
 ## Game Sounds ##
 ### Character Sounds ###
