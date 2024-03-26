@@ -6,4 +6,5 @@
 - [[Game Design]]
 - [[Audio/Music]]
 - [[Coding]]
+- [[Mechanics]
 
