@@ -4,13 +4,13 @@
 
 ## Game Sounds ##
 ### Character Sounds ###
-> Blah Blah Blah
+Blah Blah Blah
 
 ### Object Sounds ###
-> Blah Blah Blah
+Blah Blah Blah
 
 ### Ambient Sounds ###
-> Blah Blah Blah
+Blah Blah Blah
 
 ### UI SFX ###
--  Blah Blah Blah
+Blah Blah Blah
