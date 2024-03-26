@@ -1,5 +1,5 @@
 ## Mechanics ##
-> Blah Blah Blah
+Blah Blah Blah
 
 
 ## Unity Checklist ##
@@ -10,6 +10,6 @@ Blah Blah Blah
 Blah Blah Blah
 
 
-## Naming Standards ##
+## File Naming Standards ##
 Blah Blah Blah
 
