@@ -18,3 +18,9 @@
 
 ## Personas ##
 ![Frame 3 (5)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/0eadd135-5164-4640-8b01-b18228bf7935)
+
+## Level Design ##
+Blah Blah Blah
+
+## UI Design ##
+Blah Blah Blah
