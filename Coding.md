@@ -1,17 +1,19 @@
-## Mechanics ##
+# Mechanics #
 ### Character Mechanics ###
 blah blah blah
+
 ### Environment Mechanics ###
 blah blah blah
+
 ### Enemy Mechanics ###
 blah blah blah
 
 
-## Unity Checklist ##
+# Unity Checklist #
 Blah Blah Blah
 
 
-## Asset List ##
+# Asset List #
 Blah Blah Blah
 
 
