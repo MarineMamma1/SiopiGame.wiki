@@ -1,6 +1,5 @@
-- [[Style Guide]]
+## Style Guide ##
 
-- [[Game Art]]
 
 ## Concept Art ##
 Blah Blah Blah
