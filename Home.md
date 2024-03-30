@@ -1,5 +1,7 @@
 # Game Description #
 
+### Story ###
+
 
 ### Setting ###
 
