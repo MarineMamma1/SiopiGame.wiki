@@ -1,5 +1,4 @@
 - [[Style Guide]]
-Blah Blah Blah
 
 ## Concept Art ##
 Blah Blah Blah
