@@ -1,10 +1,10 @@
 ## Game Description ##
 
-##Setting##
+### Setting ###
 
-##Story##
+### Story ###
 
-##Historical Accuracy##
+### Historical Accuracy ###
 
 ## Page Links ##
 - [[Design]]
