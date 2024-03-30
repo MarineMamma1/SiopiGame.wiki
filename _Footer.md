@@ -4,5 +4,4 @@
 - [[Audio]]
 - [[Coding]]
 - [[Design Guide]]
-- [[Design Guide]]
-- [[Design Guide]]
+- [[Style Guide]]
