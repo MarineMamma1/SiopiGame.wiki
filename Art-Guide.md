@@ -1,5 +1,5 @@
-# Concept Art #
-![Frame 5 (1)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/aaec9329-e96c-44b5-9c36-4ee577ffbabe)
+# Main Character Concept Art #
+![Frame 5 (2)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/cbb8e3db-b330-456b-803a-50860080c13f)
 
 
 # Character Design #
