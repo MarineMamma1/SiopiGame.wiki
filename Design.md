@@ -1,5 +1,5 @@
 # Style Guide #
-![Frame 1](https://github.com/MarineMamma1/SiopiGame/assets/163087025/5cc19b58-a50f-43e8-a182-1b2167942be7)
+![Frame 1](https://github.com/MarineMamma1/SiopiGame/assets/163087025/ad191591-82a4-47dc-a497-59edbf0dfab2)
 
 
 ## Level Design ##
