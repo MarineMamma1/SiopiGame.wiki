@@ -1,13 +1,14 @@
-## Style Guide ##
+# Style Guide #
 Blah Blah Blah
 
+# Design #
 ## Level Design ##
 Blah Blah Blah
 
-# Art #
 ## UI Design ##
 Blah Blah Blah
 
+# Art #
 ## Concept Art ##
 Blah Blah Blah
 
