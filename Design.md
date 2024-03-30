@@ -22,8 +22,7 @@
 ![Frame 3 (5)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/0eadd135-5164-4640-8b01-b18228bf7935)
 
 
-## Style Guide ##
-![Frame 1 (4)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/cce9af4c-a256-49e6-a149-afbfe2f6c279)
+- [[Style Guide]]
 
 
 ## Level Design ##
