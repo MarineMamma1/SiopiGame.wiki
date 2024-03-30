@@ -1,8 +1,8 @@
 # Links #
 
-- [[Design Guide]]
-- [[Design Guide]]
-- [[Design Guide]]
+- [[Art Guide]]
+- [[Audio]]
+- [[Coding]]
 - [[Design Guide]]
 - [[Design Guide]]
 - [[Design Guide]]
