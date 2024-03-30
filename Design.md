@@ -1,7 +1,5 @@
 ![Frame 1 (1)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/dc19b72e-da19-4081-9f36-e974cdc7aa17)
 
-
-
 ## Level Design ##
 Blah Blah Blah
 
