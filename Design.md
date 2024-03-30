@@ -15,7 +15,7 @@
 
 
 ## Design Pillers ##
-![Frame 3 (2)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/063645c7-4e6e-4912-93fe-0676fc77b41b)
+![Frame 3 (3)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/b3064d54-97b0-4622-a25b-bbf52dbc1ed0)
 
 
 ## Personas ##
