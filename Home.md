@@ -6,7 +6,7 @@
 
 ### Historical Accuracy ###
 
-## Page Links ##
+# Page Links #
 - [[Design]]
 - [[Audio]]
 - [[Coding]]
