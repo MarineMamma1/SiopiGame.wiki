@@ -1,7 +1,7 @@
 ## Design Guide ##
 ### Genre ###
 ### Design Pillers ###
-![Frame 4](https://github.com/MarineMamma1/SiopiGame/assets/163087025/58fb0721-4ce7-45c2-9505-fac861532c30)
+![Frame 4 (1)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/c26850ca-ee2a-45ce-8590-00e3da3d954b)
 
 
 # Style Guide #
