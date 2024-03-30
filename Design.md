@@ -1,5 +1,5 @@
 # Style Guide #
-![Frame 1 (9)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/cffb0aa5-fd05-4ca4-b647-4b945ba382a9)
+![Frame 1](https://github.com/MarineMamma1/SiopiGame/assets/163087025/8200a323-c81f-4fdc-896d-1d53c813760b)
 
 
 
