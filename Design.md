@@ -1,8 +1,7 @@
 # Design Guide #
 
 ## Project Scope ##
-### First Semester ###
-
+**First Semester**
 * Content: 
 * Locations:
 * Levels:
