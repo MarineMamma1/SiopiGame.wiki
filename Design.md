@@ -19,7 +19,7 @@
 
 
 ## Personas ##
-![Frame 4 (4)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/32c39296-6ec7-40b0-a226-2857a1405cb5)
+![Frame 3 (5)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/0eadd135-5164-4640-8b01-b18228bf7935)
 
 
 ## Style Guide ##
