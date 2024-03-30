@@ -1,8 +1,8 @@
 # Game Description #
 
+
 ### Setting ###
 
-### Story ###
 
 ### Historical Accuracy ###
 
