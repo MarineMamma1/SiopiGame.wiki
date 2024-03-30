@@ -1,5 +1,5 @@
 # Style Guide #
-Blah Blah Blah
+[Untitled.pdf](https://github.com/MarineMamma1/SiopiGame/files/14811002/Untitled.pdf)
 
 
 ## Level Design ##
