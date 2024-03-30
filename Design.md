@@ -7,22 +7,22 @@
 * Levels:
 * Missions:
 
-# Game Flow #
+## Game Flow ##
 
-# Look and Feel #
+## Look and Feel ##
 
-# Genre #
+## Genre ##
 
 
-# Design Pillers #
+## Design Pillers ##
 ![Frame 3 (2)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/063645c7-4e6e-4912-93fe-0676fc77b41b)
 
 
-# Personas #
+## Personas ##
 ![Frame 4 (4)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/32c39296-6ec7-40b0-a226-2857a1405cb5)
 
 
-# Style Guide #
+## Style Guide ##
 ![Frame 1 (1)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/8172b5f5-c862-4dcc-b265-99e833b346d2)
 
 
