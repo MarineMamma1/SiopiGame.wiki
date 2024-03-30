@@ -4,13 +4,6 @@
 - [[Style Guide]]
 
 
-## Level Design ##
-Blah Blah Blah
-
-## UI Design ##
-Blah Blah Blah
-
-
 # Art #
 
 ## Concept Art ##
