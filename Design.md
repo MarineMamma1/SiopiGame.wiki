@@ -1,6 +1,5 @@
 # Style Guide #
-[Untitled.pdf](https://github.com/MarineMamma1/SiopiGame/files/14811002/Untitled.pdf)
-![](file:///C:/Users/indyd/Downloads/Untitled.pdf)
+![Frame 1](https://github.com/MarineMamma1/SiopiGame/assets/163087025/5cc19b58-a50f-43e8-a182-1b2167942be7)
 
 
 ## Level Design ##
