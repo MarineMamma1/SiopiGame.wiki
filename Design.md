@@ -3,8 +3,8 @@
 
 ## Design Guide ##
 ### Genre ###
-### Genre ###
-### Genre ###
+### Design Pillers ###
+### Personas ###
 
 ## Level Design ##
 Blah Blah Blah
