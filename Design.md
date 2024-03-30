@@ -7,6 +7,10 @@
 * Levels:
 * Missions:
 
+# Game Flow #
+
+# Look and Feel #
+
 # Genre #
 
 
