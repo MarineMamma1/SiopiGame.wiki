@@ -1,4 +1,4 @@
-# Style Guid #
+# Style Guide #
 ![Frame 1 (7)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/3211a1c3-910c-468e-9de4-013745086bd4)
 
 ## Level Design ##
