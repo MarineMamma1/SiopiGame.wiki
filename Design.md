@@ -29,4 +29,4 @@ Blah Blah Blah
 
 # 3D Models #
 ## Poly Count ##
-Blah Blah Blah
+The Polycount of the game will sit around 10 000 polys max per object
