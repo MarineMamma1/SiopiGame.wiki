@@ -6,11 +6,13 @@
 * Missions:
 
 ## Game Flow ##
+Blah Blah Blah
 
 ## Look and Feel ##
+Blah Blah Blah
 
 ## Genre ##
-
+Blah Blah Blah
 
 ## Design Pillers ##
 ![Frame 5](https://github.com/MarineMamma1/SiopiGame/assets/163087025/4b82c80a-703a-465d-953f-95c744f6d3e3)
