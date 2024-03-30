@@ -1,6 +1,6 @@
 # Links #
 
-- [[Art Guide]]
+- [[Art]]
 - [[Audio]]
 - [[Coding]]
 - [[Design Guide]]
