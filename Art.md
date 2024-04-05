@@ -7,5 +7,5 @@
 The Polycount of the game will sit around 10 000 max per object.
 
 ## File Naming Conventions & Save Naming ##
-Siopi_NameOfObject_MayaFiles
-NameOfObject_Save?
+* Siopi_NameOfObject_MayaFiles
+* NameOfObject_Save?
