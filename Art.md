@@ -7,7 +7,8 @@
 The Polycount of the game will sit around 10 000 max per object.
 
 ## File Naming Conventions ##
-If the model only has itself name the folder like 1
-If the model has two objects in it have a parent folder with a name then name the folders like 1 inside.
+* If the model only has itself name the folder like 1
+* If the model has two objects in it have a parent folder with a name then name the folders like 1 inside.
+
 1. Siopi_NameOfObject_MayaFiles
 1. NameOfObject_Save?
