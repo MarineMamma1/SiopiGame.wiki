@@ -1,5 +1,5 @@
 # Main Character #
-![Frame 5 (2)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/cbb8e3db-b330-456b-803a-50860080c13f)
+![Frame 5 (4)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/4923140d-97fe-4f4b-9d50-88183ca77fac)
 
 
 # 3D Models #
