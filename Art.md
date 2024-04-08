@@ -13,6 +13,8 @@ The Polycount of the game will sit around 10 000 max per object.
 * Parent_Folder_Name (e.g., "ChimneySweepEnemy")
 * Siopi_NameOfObject_MayaFiles (e.g., "Body_Model")
 * Siopi_NameOfObject_MayaFiles (e.g., "Weapon_Model")
+### For saves ###
+* NameOfObject_Save?
 
 # 3D Models #
 ![Frame 6](https://github.com/MarineMamma1/SiopiGame/assets/163087025/d64db296-4647-4043-96db-dbb3fcde9c34)
