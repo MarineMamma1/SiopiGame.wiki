@@ -15,7 +15,6 @@ The Polycount of the game will sit around 10 000 max per object.
 * Siopi_NameOfObject_MayaFiles (e.g., "Weapon_Model")
 ### For saves ###
 * NameOfObject_Save?
-### Final save ###
 * NameOfObject_SaveFinal
 
 # 3D Models #
