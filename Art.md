@@ -7,11 +7,10 @@
 The Polycount of the game will sit around 10 000 max per object.
 
 ## File Naming Conventions ##
-Siopi_NameOfObject_MayaFiles (Step 1)
 ### If single object: ###
-* Object_Name (e.g., "Body_Model")
+* Siopi_NameOfObject_MayaFiles
 ### If multiple objects: ###
-* Parent_Folder_Name (e.g., "Character_Assets")
+* Parent_Folder_Name (e.g., "ChimneySweepEnemy")
 * Siopi_NameOfObject_MayaFiles (e.g., "Body_Model")
 * Siopi_NameOfObject_MayaFiles (e.g., "Weapon_Model")
 
