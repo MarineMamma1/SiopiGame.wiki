@@ -1,6 +1,10 @@
 # Mechanics #
 ### Character Mechanics ###
-blah blah blah
+Walk
+Sprint
+Glide
+Hum
+Violin Attack
 
 ### Environment Mechanics ###
 blah blah blah
