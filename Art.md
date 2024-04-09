@@ -4,7 +4,7 @@
 
 # 3D Models #
 ## Poly Count ##
-The Polycount of the game will sit around 10 000 max per object.
+The Polycount of the game will sit around 5 000 max per object.
 
 ## File Naming Conventions ##
 ### If single object: ###
