@@ -6,7 +6,7 @@
 ![Frame 6 (1)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/bcd45677-72f8-43b6-9ea8-fe18db85ef1f)
 
 
-# 3D Models #
+# 3D Modeling Guide #
 ## Poly Count ##
 The Polycount of the game will sit around 5 000 max per object.
 
