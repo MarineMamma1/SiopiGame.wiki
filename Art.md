@@ -3,8 +3,7 @@
 
 
 # Concept Art #
-# Main Character #
-![Frame 5 (4)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/4923140d-97fe-4f4b-9d50-88183ca77fac)
+![Frame 6 (1)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/bcd45677-72f8-43b6-9ea8-fe18db85ef1f)
 
 
 # 3D Models #
