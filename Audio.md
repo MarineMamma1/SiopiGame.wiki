@@ -9,15 +9,18 @@ File Types Used
 - .mp3
 - .wav
 
-# Game Sounds #
+# Sounds & SFX #
+
 ### Character Sounds ###
-The main character sounds the player will hear throughout their experience will be the controllable humming that can be utilised in a variety of different ways during gameplay. Other character sounds will include footsteps
+- Footsteps (walk, run)
+- Humming Notes (C, D, E, F, G, A, B)
 
 ### Object Sounds ###
-Blah Blah Blah
+- Violin (Whoosh attack)
+- Door (Open, Close)
 
 ### Ambient Sounds ###
-There will be a fairly strong focus on ambient sounds throughout the game to help immerse the players. These sounds will be especially apparent at the beginning of the game when the music is non-existent, as the game will have to rely on means other than music to hold the players interest. These ambient sounds will be heard by the player in a variety of different scenarios. Such scenarios include when the player is running around the map with soft rain playing in the background to add to the games gloomy feel early on.
+- Rain Ambience
 
-### UI SFX ###
-Each UI element will have its own sound to make the game feel more interactive. This includes clicking SFX when the player is selecting options on the pause screen, or on the title screen. 
+### UI Sounds ###
+- Button Press
