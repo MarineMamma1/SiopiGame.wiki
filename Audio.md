@@ -5,7 +5,9 @@ Being a Metroidvania game, one of the most important aspects to nail down was th
 When originally brainstorming ideas about the audio and music for this game, we decided that we wanted a slow calming ambience to the game, specifically at the start when the music has not developed. As the game is based around the art nouveau style but the music not so much, it can be viewed as a sort of contemporary spin on classical music. This also helps appeal to the young audience we are aiming for as they generally prefer upbeat music over old classical music.
 
 # File Conventions #
-File Types Used - .mp3, .wav
+File Types Used
+- .mp3
+- .wav
 
 # Game Sounds #
 ### Character Sounds ###
