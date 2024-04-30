@@ -21,6 +21,7 @@ File Types Used
 
 ### Ambient Sounds ###
 - Rain Ambience
+- Background Piano Music (Gymnopedie no.1)
 
 ### UI Sounds ###
 - Button Press
