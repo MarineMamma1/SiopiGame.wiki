@@ -12,7 +12,7 @@ File Types Used
 # Sounds & SFX #
 
 ### Character Sounds ###
-- Footsteps (walk, run)
+- Footsteps (Walk, Run)
 - Humming Notes (C, D, E, F, G, A, B)
 
 ### Object Sounds ###
