@@ -8,8 +8,6 @@
 ## Game Flow ##
 Blah Blah Blah
 
-## Look and Feel ##
-Blah Blah Blah
 
 ## Genre ##
 Blah Blah Blah
