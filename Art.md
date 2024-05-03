@@ -22,4 +22,4 @@ The Polycount of the game will sit around 5 000 max per object.
 * NameOfObject_SaveFinal
 
 # 3D Models #
-![Frame 5 (6)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/f7e57c4f-08d6-474e-a455-e6f0d33ddcc6)
+![Frame 5 (7)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/68aa44ba-4006-42e9-8e9a-08439be03fdf)
