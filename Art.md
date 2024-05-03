@@ -6,7 +6,7 @@
 # Concept Art Guide #
 
 ## Art Nouveau ##
-Art Nouveau was made in the 1860's and internationaly recognised in the 1880's, it was created to combat the rise of industrialisation and factory made products that took away the craftsmanship out of products. 
+Art Nouveau was made in the 1860's and internationaly recognised in the 1880's, it was created to combat the rise of industrialisation and factory made products that took away the craftsmanship out of products. Art Nouveau is defined by its inspiraction of the natural world using organic shapes, cuved lines, and asymmetric symmetry. Stained glass art. and stylised versions of natural elements like leaves, animals, flowers e.c.t. 
 
 ## Characters ##
 The characters in the game will be themed around the 1880's - 1900's in style and clothing as well as the way they will speak.
