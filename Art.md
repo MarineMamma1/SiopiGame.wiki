@@ -1,5 +1,5 @@
 # Style Guide #
-![Frame 1 (5)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/320bffb4-0f94-486c-9e22-4784f299fe90)
+![Frame 1 (6)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/54f063fd-7b1d-4b96-ad77-7de6c0014ece)
 
 
 # Concept Art #
@@ -22,4 +22,4 @@ The Polycount of the game will sit around 5 000 max per object.
 * NameOfObject_SaveFinal
 
 # 3D Models #
-![Frame 5 (5)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/1c956677-ac60-4ee4-9134-731d8a601125)
+![Frame 5 (6)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/f7e57c4f-08d6-474e-a455-e6f0d33ddcc6)
