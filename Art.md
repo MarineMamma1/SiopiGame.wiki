@@ -5,12 +5,15 @@
 
 # Concept Art Guide #
 
+## Art Nouveau ##
+Art Nouveau was made in the 1860's and internationaly recognised in the 1880's, it was created to combat the rise of industrialisation and factory made products that took away the craftsmanship out of products. 
+
 ## Characters ##
 The characters in the game will be themed around the 1880's - 1900's in style and clothing as well as the way they will speak.
-The characters in the game will be distinct from eachother through their clothing style and shape language. 
+They will be distinct from eachother through their clothing style and shape language as well as colour when it gets re-introduced.
 
 ## Assets ##
-The asse
+The assets will be very flowy and have symmetry in parts with lots of natural themes. We dont want them to be too intricate and complicated because it will make them hard to model and still be low poly.
 
 # Concept Art #
 ![Frame 6 (1)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/bcd45677-72f8-43b6-9ea8-fe18db85ef1f)
