@@ -4,8 +4,13 @@
 
 
 # Concept Art Guide #
-The characters in the game will be themed around the 1800's in style and clothing as well as the way they will speak. 
-The same is true for the assets like furniture and other objects.
+
+## Characters ##
+The characters in the game will be themed around the 1880's - 1900's in style and clothing as well as the way they will speak.
+The characters in the game will be distinct from eachother through their clothing style and shape language. 
+
+## Assets ##
+The asse
 
 # Concept Art #
 ![Frame 6 (1)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/bcd45677-72f8-43b6-9ea8-fe18db85ef1f)
