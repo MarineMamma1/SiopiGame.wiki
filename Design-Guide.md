@@ -1,6 +1,6 @@
 ## Project Scope ##
 **First Semester**
-* Content: 
+* Content: try
 * Locations:
 * Levels:
 * Missions:
