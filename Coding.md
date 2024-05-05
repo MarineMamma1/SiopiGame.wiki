@@ -44,5 +44,4 @@ The player will have to face off against two enemies and a boss.
 Blah Blah Blah
 
 
-# Asset List #
-Blah Blah Blah
+
