@@ -14,6 +14,7 @@ Siopi is a platformer game genre which can sometimes be referred as a jump 'n' r
 
 ## Abilities ##
 The main character's ability includes: 1. Phase through a wall or shatter glass. 2. Moves a platform or piece of the environment 
+An additional special ability is being able to hum through the game by pressing hold of the (H) key.
 
 ## Design Pillers ##
 ![Frame 5](https://github.com/MarineMamma1/SiopiGame/assets/163087025/4b82c80a-703a-465d-953f-95c744f6d3e3)
