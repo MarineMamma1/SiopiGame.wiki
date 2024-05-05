@@ -14,7 +14,7 @@ Gramophone : This interactable is activated when the player moves past or stands
 
 
 ### Enemy Mechanics ###
-#Enemies #
+# Enemies #
 The player will have to face off against two enemies and a boss.
 The first enemy is a rat that will move side to side, bouncing off ledges and walls and if it touches a player they will take a small amount of damage.
 The second is a chimney sweeper who will be in an idle state and run to the player when they spot them and use a swing attack after a short delay and do high damage.
