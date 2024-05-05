@@ -22,6 +22,9 @@ The player will have to face off against two enemies and a boss.
 
 -The mime a boss fight that will showcase the boss character itself, but also will have more simple versions of specific mechanics that will be used in the final version of the game to defeat the boss. Such as moving platforms to avoid projectiles or get in position to hit a weak point.
 
+# Menus #
+- The game will feature a simple menu system that lets the player start the game, pause, restart and quit the game. This is controlled by a game manager that is also responsible for controlling the UI.
+
 
 # Unity Checklist #
 Blah Blah Blah
