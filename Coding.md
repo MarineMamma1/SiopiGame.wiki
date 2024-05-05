@@ -2,8 +2,10 @@
 ### Character Mechanics ###
 Player Controller
 The player controller uses a 2D capsule collider and a 2D rigidbody with frozen rotation for 2D physics interactions. The player controller script manages the movement, jumping, gliding and proper moving platform behaviours.
-Further notes on:
+Further notes on
+
 -Jumping : The player should be able to adjust their jump height based on how long they hold jump.
+
 -Platforms : Added work is needed to be done on platforms as the player wont naturally “stick” to them
 
 ### Interactables ###
