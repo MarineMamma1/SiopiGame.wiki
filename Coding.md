@@ -8,7 +8,8 @@ Further notes on
 -Jumping : The player should be able to adjust their jump height based on how long they hold jump.
 
 Attached to the character controller is the humming game object.
--Humming. The player can hold down their ‘Hum’ key (H) and which triggers a humming noise from the player character. While this is happening, the player can move their mouse or controller joystick to alter the pitch based on the direction they’re holding. 
+
+-To hum the player can hold down their ‘Hum’ key (H) and which triggers a humming noise from the player character. While this is happening, the player can move their mouse or controller joystick to alter the pitch based on the direction they’re holding. 
 
 -Other objects react would then react to the humming if it’s at a certain pitch.
 
