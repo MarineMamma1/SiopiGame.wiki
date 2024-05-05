@@ -6,7 +6,6 @@ Further notes on
 
 -Jumping : The player should be able to adjust their jump height based on how long they hold jump.
 
--Platforms : Added work is needed to be done on platforms as the player wont naturally “stick” to them
 
 ### Interactables ###
 
