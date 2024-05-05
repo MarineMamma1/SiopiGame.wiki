@@ -16,7 +16,7 @@ They will be distinct from eachother through their clothing style and shape lang
 The assets will be very flowy and have symmetry in parts with lots of natural themes. We dont want them to be too intricate and complicated because it will make them hard to model and still be low poly.
 
 # Concept Art #
-![Frame 6 (1)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/bcd45677-72f8-43b6-9ea8-fe18db85ef1f)
+![Frame 6 (3)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/5860465e-b968-45a6-b53b-6427587bcb36)
 
 
 
