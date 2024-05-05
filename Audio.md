@@ -24,4 +24,4 @@ File Types Used
 - Background Piano Music (Gymnopedie no.1)
 
 ### UI Sounds ###
-- Button Press
+- Button Click (Synthesised Piano Keys)
