@@ -1,7 +1,7 @@
 ## Project Scope ##
 
 * Content: Main Character, Mime Boss, Rat and Chimney Sweep
-* Locations: London
+* Locations: London 1880's
 * Levels: 1 - 3
 * Missions: To go on a quest to bring back Music and Color back to the game.
 
