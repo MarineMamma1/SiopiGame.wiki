@@ -1,6 +1,10 @@
 # Mechanics #
 ### Character Mechanics ###
-As the main character, the player will be able to move backwards and forwards, along with being able to jump and glide. The glide mechanic can only be used when the player is jumping and is activated by double pressing the jump button. The character will also be able to hum in specific notes chosen by the player. These different notes will be able to do different things to the environment. For much of the game, the character will be equipped with a violin that will deal damage to enemies in front of the character by being struck, this sends a sharp beam in the direction the character is facing.
+Player Controller
+The player controller uses a 2D capsule collider and a 2D rigidbody with frozen rotation for 2D physics interactions. The player controller script manages the movement, jumping, gliding and proper moving platform behaviours.
+Further notes on:
+-Jumping : The player should be able to adjust their jump height based on how long they hold jump.
+-Platforms : Added work is needed to be done on platforms as the player wont naturally “stick” to them
 
 ### Interactables ###
 
