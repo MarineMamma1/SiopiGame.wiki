@@ -3,8 +3,16 @@
 Player Controller
 The player controller uses a 2D capsule collider and a 2D rigidbody with frozen rotation for 2D physics interactions. The player controller script manages the movement, jumping, gliding and proper moving platform behaviours.
 Further notes on
+-Gliding : is done by the player holding jump while in the air.
 
 -Jumping : The player should be able to adjust their jump height based on how long they hold jump.
+
+Attached to the character controller is the humming game object.
+-Humming. The player can hold down their ‘Hum’ key (H) and which triggers a humming noise from the player character. While this is happening, the player can move their mouse or controller joystick to alter the pitch based on the direction they’re holding. 
+
+-Other objects react would then react to the humming if it’s at a certain pitch.
+
+-There are currently two interactions. The first is activating moving platforms, the second is temporarily opening doors. A third interaction is still being planned.
 
 
 ### Interactables ###
