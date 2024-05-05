@@ -6,9 +6,20 @@ Pascal case for classes, methods, functions and namespaces. Capitalize each word
 
 Camel case for variable names. Capitalize everything after the first word E.g.
 
-- bool isSinging = false;
+-bool isSinging = false;
 
+# Controls #
+As the controls are handled by the new Unity Input System package the player is able to use keyboard and mouse or controller.
 
+Left Right Move: A and D, left or right, on left thumbstick (and DPAD) (Xbox)
+
+Fire: Left Click or Right Trigger (Xbox)
+
+Hum / Hum Selection: Hold H and cycle with mouse or X and cycle with right thumbstick (Xbox)
+
+Jump: Space or A (Xbox)
+
+Menu: ESC or Start (Xbox)
 
 # Mechanics #
 ### Character Mechanics ###
