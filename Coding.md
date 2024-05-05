@@ -1,3 +1,15 @@
+# Coding Standards # 
+
+Pascal case for classes, methods, functions and namespaces. E.g.
+
+-OnSing()
+
+Camel case for variable names. E.g.
+
+- bool isSinging = false;
+
+
+
 # Mechanics #
 ### Character Mechanics ###
 Player Controller
