@@ -1,10 +1,10 @@
 # Coding Standards # 
 
-Pascal case for classes, methods, functions and namespaces. E.g.
+Pascal case for classes, methods, functions and namespaces. Capitalize each word E.g.
 
 -OnSing()
 
-Camel case for variable names. E.g.
+Camel case for variable names. Capitalize everything after the first word E.g.
 
 - bool isSinging = false;
 
