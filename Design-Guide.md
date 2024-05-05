@@ -6,7 +6,8 @@
 * Missions: To go on a quest to bring back Music and Color back to the game.
 
 ## Game Flow ##
-Blah Blah Blah
+As the story slowly uncovers the reasons behind music being banned, little by little the main character realizes it is related to the Mime.
+Humming is a side motivation to provoke the player to continue to be invested in the flow of game as it sparks interest and intrigue to the reasons why music and color is stifled. Not only does the humming play a vital part of the game but the sounds effects of walking in high heels also creates a sense of mystery.
 
 
 ## Genre ##
@@ -17,13 +18,13 @@ The main character's ability includes: 1. Phase through a wall or shatter glass.
 An additional special ability is being able to hum through the game by pressing hold of the (H) key.
 
 ## Design Pillars ##
-Metroidvania 
-Combining features of Metroid and Castlevania they gather abilities and items throughout the non-linear game play. 
+Metroidvania: 
+Combining features of Metroid and Castlevania, they gather abilities and items throughout the non-linear game play. 
 
-Platformer 
-A action game where you move the character to progress through the level. Platformer normally includes some elements of jump and obstacle avoidance mechanics.
+Platformer:
+An action game where you move the character to progress through the level. Platformer normally includes some elements of jump and obstacle avoidance mechanics.
 
-Music
+Music:
 Art Nouveau classical piano and sound effects.
 
 ## Personas ##
