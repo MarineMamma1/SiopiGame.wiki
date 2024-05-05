@@ -14,11 +14,13 @@ As the main character, the player will be able to move backwards and forwards, a
 
 
 ### Enemy Mechanics ###
-# Enemies #
 The player will have to face off against two enemies and a boss.
-The first enemy is a rat that will move side to side, bouncing off ledges and walls and if it touches a player they will take a small amount of damage.
-The second is a chimney sweeper who will be in an idle state and run to the player when they spot them and use a swing attack after a short delay and do high damage.
-The mime a boss fight that will showcase the boss character itself, but also will have more simple versions of specific mechanics that will be used in the final version of the game to defeat the boss. Such as moving platforms to avoid projectiles or get in position to hit a weak point.
+
+-The first enemy is a rat that will move side to side, bouncing off ledges and walls and if it touches a player they will take a small amount of damage.
+
+-The second is a chimney sweeper who will be in an idle state and run to the player when they spot them and use a swing attack after a short delay and do high damage.
+
+-The mime a boss fight that will showcase the boss character itself, but also will have more simple versions of specific mechanics that will be used in the final version of the game to defeat the boss. Such as moving platforms to avoid projectiles or get in position to hit a weak point.
 
 
 # Unity Checklist #
