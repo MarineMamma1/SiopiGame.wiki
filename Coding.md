@@ -39,6 +39,34 @@ The player will have to face off against two enemies and a boss.
 ### Menus ###
 - The game will feature a simple menu system that lets the player start the game, pause, restart and quit the game. This is controlled by a game manager that is also responsible for controlling the UI.
 
+# Issue Tracking # 
+
+**Describe the bug**
+
+A clear and concise description of what the bug is.
+
+**Version**
+- In which version/build of the game did this happen?
+(your builds should be somehow labelled - possibly just exe name)
+
+**To Reproduce**
+Steps to reproduce the behavior:
+1. Go to '...'
+2. Click on '....'
+3. Scroll down to '....'
+4. See error
+
+**Expected behavior**
+A clear and concise description of what you expected to happen.
+
+**Screenshots**
+If applicable, add screenshots to help explain your problem.
+
+**Desktop System (please complete the following information):**
+- OS: [e.g. Windows10, Windows8.1, MacOSX]
+
+**Additional context**
+Add any other context about the problem here.
 
 # Unity Checklist #
 Blah Blah Blah
