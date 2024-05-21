@@ -89,6 +89,7 @@ If relevant, include screenshots to further illustrate the issue.
 **Additional Details**
 Include any other details or context regarding the problem here.
 # Unity Checklist #
+
 Tutorial text object in menu
 Tweak footstep loudness
 Fix groundcheck, switch to raycast
