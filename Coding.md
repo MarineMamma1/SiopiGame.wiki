@@ -97,6 +97,6 @@ Include any other details or context regarding the problem here.
 - Implement BG asset.
 - try some different input methods for humming and pitch change
 - To to fix character stickiness
-- Bring safteyBranch to mainBranch
+
 
 
