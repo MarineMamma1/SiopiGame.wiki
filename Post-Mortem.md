@@ -1,4 +1,4 @@
-# SEMESTER ONE
+# Semester One
 
 ## What went well
 - We have a game 
