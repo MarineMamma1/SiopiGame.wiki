@@ -14,8 +14,6 @@
 - Could have done more testing.
 
 - Didn't use Trello properly.
-we all needed to use the trello a bit more and better untalise it.
-
 - Communication could be better.
 - Worked Individually allot.
 - Scheduling and time management .
