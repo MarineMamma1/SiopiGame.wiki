@@ -1,5 +1,3 @@
-**# Post Mortem**
-
 ## What went well
 - We have a game 
 - The art assets turned out well
