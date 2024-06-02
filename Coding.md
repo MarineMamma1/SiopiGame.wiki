@@ -90,13 +90,4 @@ If relevant, include screenshots to further illustrate the issue.
 Include any other details or context regarding the problem here.
 # Unity Checklist #
 
-- Tutorial text object in menu
-- Tweak footstep loudness
-- Fix groundcheck, switch to raycast
-- Fix door and platform logic - player has to shimmy around it for it to work
-- Implement BG asset.
-- try some different input methods for humming and pitch change
-- To to fix character stickiness
-
-
 
