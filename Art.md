@@ -1,4 +1,5 @@
 # Style Guide #
+_Panels will need to be updated with all relevant concepts and models for this semester_
 ![Frame 1 (7)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/bba0967d-eefc-4836-ab6a-1e213850ad30)
 
 
