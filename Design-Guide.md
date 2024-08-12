@@ -14,8 +14,7 @@ Siopi is a 3D platformer game, a genre that dates back to the start of the 1990'
 
 
 ## Abilities ##
-The main character's ability includes: 1. Phase through a wall or shatter glass. 2. Moves a platform or piece of the environment 
-An additional special ability is being able to hum through the game by pressing hold of the (H) key.
+******
 
 ## Design Pillars ##
 3D Platformer: 
