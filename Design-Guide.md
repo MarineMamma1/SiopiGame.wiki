@@ -1,37 +1,37 @@
 ## Project Scope ##
 
-* Content: Main Character, Mime Boss, Rat and Chimney Sweep
+* Characters: Main Character, *****
 * Locations: London 1880's
-* Levels: 1 - 3
-* Missions: To go on a quest to bring back Music and Color back to the game.
+* Levels: 4
+* Missions: To retrieve all the vinyls from each gramophone and place them in the statues hands.
 
 ## Game Flow ##
-As the story slowly uncovers the reasons behind music being banned, little by little the main character realizes it is related to the Mime.
-Humming is a side motivation to provoke the player to continue to be invested in the flow of game as it sparks interest and intrigue to the reasons why music and color is stifled. Not only does the humming play a vital part of the game but the sounds effects of walking in high heels also creates a sense of mystery.
+The game map is a large circle segmented into four separate areas. The player will spawn in the first of these segments where they will be introduced to the games' basic mechanics and its objective - to collect all the vinyls around the map and return them to the statues in the maps centre. Each of the four segments of the map has a vinyl in it somewhere, it is the players job to adventure around the map and try find where these are located. Once the player has retrieved all the vinyls to their correct statue, it will open up a large and grand staircase to the finish of the game.
 
 
 ## Genre ##
-Siopi is a platformer game genre which can sometimes be referred as a jump 'n' run game. They are generally a sub-category of action-adventure game that promotes exploration to different environments where the levels have obstacles and the player must climb and jump across the platforms. The genre came from the 1980's arcade game called Space Panic and other games such as Super Mario Bros (1985). 
+Siopi is a 3D platformer game, a genre that dates back to the start of the 1990's with the release of the game Alpha Wave. 3D platformer games share many of the same characteristics as a 2D platformer game, however, the player is given more freedom as they have the ability to move around a 3 dimensional game world. 3D platformer games mostly have simple run and jump mechanics, along with simple attack mechanics to help the player defeat enemies. A classic example of this genre is Mario 64.
+
 
 ## Abilities ##
 The main character's ability includes: 1. Phase through a wall or shatter glass. 2. Moves a platform or piece of the environment 
 An additional special ability is being able to hum through the game by pressing hold of the (H) key.
 
 ## Design Pillars ##
-Metroidvania: 
-Combining features of Metroid and Castlevania, they gather abilities and items throughout the non-linear game play. 
+3D Platformer: 
+An action/adventure based genre that generally involves the player using simple run, jump, and attack mechanics to progress. 
 
-Platformer:
-An action game where you move the character to progress through the level. Platformer normally includes some elements of jump and obstacle avoidance mechanics.
+Weapons:
+A strong focus will be on the weapons of the game. Having unique and creative weapons that the player can use will make a more authentic experience for the player
 
 Music:
-Art Nouveau classical piano and sound effects.
+Sound is a great way to express genre, tone, and emotions. Siopi will have a big focus on sound for this reason. Well designed music and sound effects will help create a greater immersive experience for the user.
 
 ## Personas ##
 ![Frame 3 (5)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/0eadd135-5164-4640-8b01-b18228bf7935)
 
 ## Level Design ##
-The Level Design is created in such a way that suspended platforms can move up and down or right to left. Players are taught how to navigate different areas of the environment at the start of the game when the gramophone plays like a tutorial of how to utilize finding different instruments as items and the abilities that it comes with. Like most platformer games, the main character tries to take down enemies, maneuver through obstacles, while gliding across from one platform to the next to bring back music and color into the game. 
+The Level Design is created in such a way that each segment of the game will give the player a different experience from the rest, however this doesn't mean each segment will be of a different genre. Each segment will still share the late 19th century England aesthetic, they will each highlight a different part of this 19th century life, such as elegant and relaxing parks to polluted and putrid city streets.
 
 ## UI Design ##
-Constructed with Clear Visual cues by utilizing distinct colors and shapes for icons that aid users to easily pick up the game at hand. The muted tonality of colors reflect the dire state Siopi is submerged in, in the beginning of the game. The Responsive Design enables different devices to play Siopi on various computers such as Desktops or Laptops while maintaining functionality. Intuitive Navigational Menus are arranged in such a way the layout and placement of buttons have a logical order to the game and for the player to easily select the option they require. The Navigation is quite simple, yet elegantly crafted for Siopi to avoid over complicating the simplistic Metroidvania Platformer game and to detract the player from the game. Feedback such as a piano note can be heard when clicking on a Menu. This also encompasses the overarching theme of discovery of music as the player progresses through the quest of finding out why music has been banned in the world of Siopi. 
+Constructed with clear audible and visual cues by utilizing distinct colours and shapes for icons that aid users to easily pick up the game at hand. The responsive design enables different devices to play Siopi on various computers such as Desktops or Laptops while maintaining functionality. Intuitive navigational menus are arranged in such a way the layout and placement of buttons have a logical order to the game and for the player to easily select the option they require. The Navigation is quite simple, yet elegantly crafted for Siopi to avoid over-complicating the simple 3D Platformer game . Feedback such as a piano note can be heard when clicking on a menu, emphasising the design pillar of music.
