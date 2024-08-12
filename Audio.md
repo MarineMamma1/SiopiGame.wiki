@@ -16,11 +16,15 @@ File Types Used
 - Humming Notes (C, D, E, F, G, A, B)
 
 ### Object Sounds ###
+- Object pick-up sfx
 - Violin (Whoosh attack)
-- Door (Open, Close)
 
 ### Ambient Sounds ###
-- Rain Ambience
+Environmental Sounds
+- Gentle Wind
+- Birds Chirping
+- Factory Sounds
+- Busy City Sounds
 - Background Piano Music (Gymnopedie no.1)
 
 ### UI Sounds ###
