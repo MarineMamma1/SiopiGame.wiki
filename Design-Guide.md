@@ -1,6 +1,6 @@
 ## Project Scope ##
 
-* Characters: Main Character, *****
+* Characters: Main Character, ______, ______
 * Locations: London 1880's
 * Levels: 4
 * Missions: To retrieve all the vinyls from each gramophone and place them in the statues hands.
