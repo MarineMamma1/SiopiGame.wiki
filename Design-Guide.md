@@ -14,7 +14,7 @@ Siopi is a 3D platformer game, a genre that dates back to the start of the 1990'
 
 
 ## Abilities ##
-_(filler text)_
+_list abilities and uses_
 
 ## Design Pillars ##
 3D Platformer: 
