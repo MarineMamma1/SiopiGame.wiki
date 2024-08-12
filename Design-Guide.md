@@ -30,7 +30,7 @@ Sound is a great way to express genre, tone, and emotions. Siopi will have a big
 ![Frame 3 (5)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/0eadd135-5164-4640-8b01-b18228bf7935)
 
 ## Level Design ##
-The Level Design is created in such a way that each segment of the game will give the player a different experience from the rest, however this doesn't mean each segment will be of a different genre. Each segment will still share the late 19th century England aesthetic, they will each highlight a different part of this 19th century life, such as elegant and relaxing parks to polluted and putrid city streets.
+The Level Design is created in such a way that each segment of the game will give the player a different experience from the rest, however this doesn't mean each segment will be of a different genre. Each segment will still share the late 19th century England aesthetic, however, they will each highlight a different part of this 19th century life, such as elegant and relaxing parks to polluted and putrid city streets.
 
 ## UI Design ##
 Constructed with clear audible and visual cues by utilizing distinct colours and shapes for icons that aid users to easily pick up the game at hand. The responsive design enables different devices to play Siopi on various computers such as Desktops or Laptops while maintaining functionality. Intuitive navigational menus are arranged in such a way the layout and placement of buttons have a logical order to the game and for the player to easily select the option they require. The Navigation is quite simple, yet elegantly crafted for Siopi to avoid over-complicating the simple 3D Platformer game . Feedback such as a piano note can be heard when clicking on a menu, emphasising the design pillar of music.
