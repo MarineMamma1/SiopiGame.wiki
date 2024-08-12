@@ -20,7 +20,6 @@ File Types Used
 - Violin (Whoosh attack)
 
 ### Ambient Sounds ###
-Environmental Sounds
 - Gentle Wind
 - Birds Chirping
 - Factory Sounds
