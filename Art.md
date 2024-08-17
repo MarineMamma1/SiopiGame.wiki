@@ -3,7 +3,7 @@ _Panels will need to be updated with all relevant concepts and models for this s
 
 -
 
-![Frame 1 (7)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/bba0967d-eefc-4836-ab6a-1e213850ad30)
+![Frame 3](https://github.com/user-attachments/assets/a3e64a81-00ff-413f-8dd4-5a54348fa2f0)
 
 
 
