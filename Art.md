@@ -1,5 +1,5 @@
 # Style Guide #
-_Panels will need to be updated with all relevant concepts and models for this semester_
+### _Panels will need to be updated with all relevant concepts and models for this semester_ ### 
 
 
 ![Frame 3](https://github.com/user-attachments/assets/a3e64a81-00ff-413f-8dd4-5a54348fa2f0)
