@@ -1,13 +1,9 @@
 # Music #
 ### Inspirations ###
-As one of Siopi's design pillars is music, it was a key focus during the games' development. There were many different paths we could have gone down with the music, the most logical being a late 19th Century - early 20th Century based soundtrack that consisted of classical piano music. 
-
-_Further expand this paragraph_
-
+_Redo this whole paragraph_
 ### Theme ###
-When originally brainstorming ideas about the audio and music for this game, we decided that we wanted a slow calming ambience to the game, except for when the player is the in city area, then the sound becomes more chaotic and frantic. As the game is based around the art nouveau style, it was key to have the music match the aesthetic of the game to create a seamless blend between different elements of the game.
+When originally brainstorming ideas about the audio and music for this game, we decided that we wanted a calming but upbeat ambience to the game, except for when the player is the in city area, then the sounds and music become more chaotic and frantic. As the game is based around the art nouveau style, it was key to have the music match the aesthetic of the game to create a seamless blend between different elements of the game. This specific sound design will allow us further control the players emotions when they play the game, which makes it feel more authentic and immersive. We want to be able to reflect the different aspects of late 19th century English life, the change in sound design across different areas of the map will help us achieve this feeling, as players who are in the park will feel a lot more relaxed than players who are in the city area that feel like they need to be rushing to do things. This change in dynamic highlights the difference between the newly industrialised urban areas of England and the more peace-kept rural areas that lean more towards agriculture. The sound designs theme will be able to properly convey this without confusing the player on an auditory level.
 
-_Further expand this paragraph_
 
 # File Conventions #
 File Types Used
@@ -29,7 +25,7 @@ File Types Used
 - Birds Chirping
 - Factory Sounds
 - Busy City Sounds
-- Background Piano Music (Gymnopedie no.1)
+- Background Music
 
 ### UI Sounds ###
-- Button Click (Synthesised Piano Keys)
+- Menu Button Click (various notes of Piano Keys)
