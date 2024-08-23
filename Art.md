@@ -1,6 +1,4 @@
 # Style Guide #
-### _Panels will need to be updated with all relevant concepts and models for this semester_ ### 
-
 
 ![Frame 3](https://github.com/user-attachments/assets/a3e64a81-00ff-413f-8dd4-5a54348fa2f0)
 
@@ -26,14 +24,17 @@ The assets will be very flowy and have symmetry in parts with lots of natural th
 # 3D Modeling Guide #
 
 ## Poly Count ##
-The Polycount of the game will sit around 5 000 max per object.
+The Polycount of the game will sit around 9000 max per object.
+
+## Texture Size ##
+Texture sizes will be set at 4000 by 4000 pixels.
 
 ## File Naming Conventions ##
 
-### If single object: ###
+### If single object and other mayafiles are needed Follow Directions Below: ###
 * Siopi_NameOfObject_MayaFiles
 
-### If multiple objects: ###
+### If multiple objects and other: ###
 * Parent_Folder_Name (e.g., "ChimneySweepEnemy")
 * Siopi_NameOfObject_MayaFiles (e.g., "Body_Model")
 * Siopi_NameOfObject_MayaFiles (e.g., "Weapon_Model")
