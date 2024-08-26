@@ -3,7 +3,7 @@
 * Characters: Main Character, ______, ______
 * Locations: London 1880's
 * Levels: 4
-* Missions: To retrieve all the vinyls from each gramophone and place them in the statues hands.
+* Missions: To retrieve all the records from each gramophone and place them in the statues hands.
 
 ## Game Flow ##
 The game map is a large circle segmented into four separate areas. The player will spawn in the first of these segments where they will be introduced to the games' basic mechanics and its objective - to collect all the vinyls around the map and return them to the statues in the maps centre. Each of the four segments of the map has a vinyl in it somewhere, it is the players job to adventure around the map and try find where these are located. Once the player has retrieved all the vinyls to their correct statue, it will open up a large and grand staircase to the finish of the game.
