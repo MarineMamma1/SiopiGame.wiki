@@ -13,8 +13,12 @@ The game map is a large circle segmented into four separate areas. The player wi
 Siopi is a 3D platformer game, a genre that dates back to the start of the 1990's with the release of the game Alpha Wave. 3D platformer games share many of the same characteristics as a 2D platformer game, however, the player is given more freedom as they have the ability to move around a 3 dimensional game world. 3D platformer games mostly have simple run and jump mechanics, along with simple attack mechanics to help the player defeat enemies. A classic example of this genre is Mario 64.
 
 
-## Abilities ##
-_list abilities and their uses_
+## Weapons ##
+Violin:
+The violin can be used by the player to attack players directly in front of them. The character plays a single sharp note of the violin which shoots out a burst of sound forwards which will hurt enemies. 
+
+Trumpet:
+The trumpet is a weapon that has a larger attack radius than the violin, however, it does less damage to individual enemies due to its larger radius. It can be effectively used when the player has more than one enemy around them. 
 
 ## Design Pillars ##
 3D Platformer: 
