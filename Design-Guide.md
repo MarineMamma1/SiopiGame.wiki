@@ -1,8 +1,8 @@
 ## Project Scope ##
 
-* Characters: Main Character, ______, ______
+* Characters: Main Character, Slimes, ______
 * Locations: London 1880's
-* Levels: 4
+* Levels: 2
 * Missions: To retrieve all the records from each gramophone and place them in the statues hands.
 
 ## Game Flow ##
