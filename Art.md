@@ -7,14 +7,14 @@
 # Concept Art Guide #
 
 ## Art Nouveau ##
-Art Nouveau was made in the 1860's and internationaly recognised in the 1880's, it was created to combat the rise of industrialisation and factory made products that took away the craftsmanship out of products. Art Nouveau is defined by its inspiraction of the natural world using organic shapes, cuved lines, and asymmetric symmetry. Stained glass art, mosiac work, and wrought iron, . and stylised versions of natural elements like leaves, animals, and flowers. 
+Art Nouveau was made in the 1860's and internationally recognised in the 1880's. It was created to combat the rise of industrialisation and factory made products that took away the craftsmanship out of products. Art Nouveau is defined by its inspiration of the natural world using organic shapes, curved lines, asymmetric designs in mediums such as mosaic work, paintings, and stained glass. Many of these organic shapes are stylised versions of natural flora such as plants, flowers, and vines.
 
 ## Characters ##
-The characters in the game will be themed around the 1880's - 1900's in style and clothing as well as the way they will speak.
-They will be distinct from eachother through their clothing style and shape language as well as colour when it gets re-introduced.
+The main character in the game will be themed around the 1880's - 1900's era.
+She will visually represent a typical posh English woman of this time. This means she has a nice puffy dress on and looks well kept.
 
 ## Assets ##
-The assets will be very flowy and have symmetry in parts with lots of natural themes. We don't want them to be too intricate and complicated because it will not only make them harder to model, we also want them to fit into the whole 'simple and cartoony' style that we are going for.
+All of the assets will follow a very similar design principle. This being that they will all have a fairly cartoon look to them, which will be achieved with exaggerating certain features of the assets. They will also be following the Art Nouveau design principles with the statement organic shapes and patterns. As Art Nouveau and Cartoon aren't a natural match in terms of style, we will find a nice balance between the two that ensures that both of these design aspects are clearly represented.
 
 # Concept Art #
 ![Frame 6 (3)](https://github.com/MarineMamma1/SiopiGame/assets/163087025/5860465e-b968-45a6-b53b-6427587bcb36)
