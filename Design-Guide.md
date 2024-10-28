@@ -1,6 +1,6 @@
 ## Project Scope ##
 
-* Characters: Main Character, Slimes, ______
+* Characters: Main Character, Ground Slimes, Water Slimes, Flying Slimes
 * Locations: London 1880's
 * Levels: 2
 * Missions: To retrieve all the records from each gramophone and place them in the statues hands.
@@ -17,15 +17,12 @@ Siopi is a 3D platformer game, a genre that dates back to the start of the 1990'
 Violin:
 The violin can be used by the player to attack players directly in front of them. The character plays a single sharp note of the violin which shoots out a burst of sound forwards which will hurt enemies. 
 
-Trumpet:
-The trumpet is a weapon that has a larger attack radius than the violin, however, it does less damage to individual enemies due to its larger radius. It can be effectively used when the player has more than one enemy around them. 
-
 ## Design Pillars ##
 3D Platformer: 
 An action/adventure based genre that generally involves the player using simple run, jump, and attack mechanics to progress. 
 
 Weapons:
-A strong focus will be on the weapons of the game. Having unique and creative weapons that the player can use will make a more authentic experience for the player
+A strong focus will be on the weapons of the game. Having a unique and creative weapon that the player can use will make a more authentic experience for the player
 
 Music:
 Sound is a great way to express genre, tone, and emotions. Siopi will have a big focus on sound for this reason. Well designed music and sound effects will help create a greater immersive experience for the user.
@@ -37,4 +34,4 @@ Sound is a great way to express genre, tone, and emotions. Siopi will have a big
 The Level Design is created in such a way that each segment of the game will give the player a different experience from the rest, however this doesn't mean each segment will be of a different genre. Each segment will still share the late 19th century England aesthetic, however, they will each highlight a different part of this 19th century life, such as elegant and relaxing parks to polluted and putrid cities
 
 ## UI Design ##
-Constructed with clear audible and visual cues by utilizing distinct colours and shapes for icons that aid users to easily pick up the game at hand. The responsive design enables different devices to play Siopi on various computers such as Desktops or Laptops while maintaining functionality. Intuitive navigational menus are arranged in such a way the layout and placement of buttons have a logical order to the game and for the player to easily select the option they require. The Navigation is quite simple, yet elegantly crafted for Siopi to avoid over-complicating the simple 3D Platformer game . Feedback such as a piano note can be heard when clicking on a menu, emphasising the design pillar of music.
+Constructed with clear audible and visual cues by utilizing distinct colours and shapes for icons that aid users to easily pick up the game at hand. The responsive design enables different devices to play Siopi on various computers such as Desktops or Laptops while maintaining functionality. Intuitive navigational menus are arranged in such a way the layout and placement of buttons have a logical order to the game and for the player to easily select the option they require. The Navigation is quite simple, yet elegantly crafted for Siopi to avoid over-complicating the simple 3D Platformer game . Feedback such as a piano note can be heard when clicking on a menu, emphasising the design pillar of music. All the UI designs will be hand-drawn and heavily inspired by the Art Nouveau art style to make sure it fits within our design framework.
