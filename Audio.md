@@ -14,7 +14,7 @@ File Types Used
 
 ### Character Sounds ###
 - Footsteps (Walk, Run)
-- Humming Notes (C, D, E, F, G, A, B)
+--
 
 ### Object Sounds ###
 - Object pick-up sfx
